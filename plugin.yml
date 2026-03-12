@@ -1,0 +1,9 @@
+name: TPAHere
+version: 1.0
+main: me.gorkem.tpahere.TPAHere
+api-version: 1.21
+
+commands:
+  tpahere:
+  tpaccept:
+  tpdeny:
